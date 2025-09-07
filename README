@@ -1,0 +1,23 @@
+"crear nombre" para crear un archivo.
+
+"concretando nombre" para crear un directorio.
+
+"eliminar nombre" para eliminar.
+
+"renombrar nombre nuevo_nombre" para renombrar.
+
+"listar" y "listar -r" para listar archivos.
+
+"buscar nombre" para buscar.
+
+"historial" para ver comandos anteriores.
+
+permisos "nombre" permisos(numero) para cambiar permisos se coloca algun numero.
+
+1 para lectura.
+2 para escritura.
+4 para ejecución.
+
+Esto es una suma, si tiene lectura y escritura 3, lectura y ejecucion 5, escritura y ejecucion 6, lectura escritura y ejecucion 7
+
+
